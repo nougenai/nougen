@@ -21,9 +21,9 @@ attrs==26.1.0
     #   referencing
 audioop-lts==0.2.2 ; python_full_version >= '3.13'
     # via gradio
-brotli==1.2.0
+brotli==1.2.1
     # via gradio
-certifi==2026.7.22
+certifi==2026.10.23
     # via
     #   httpcore
     #   httpx
@@ -50,7 +50,7 @@ fastapi==0.141.1
     # via
     #   nougen-shards (pyproject.toml)
     #   gradio
-filelock==3.32.5
+filelock==4.2.10
     # via huggingface-hub
 fsspec==2026.9.0
     # via
@@ -75,9 +75,9 @@ google-auth-oauthlib==1.4.1
     # via nougen-shards (pyproject.toml)
 googleapis-common-protos==1.75.4
     # via google-api-core
-gradio==6.28.0
+gradio==6.32.0
     # via nougen-shards (pyproject.toml)
-gradio-client==2.7.1
+gradio-client==2.7.2
     # via
     #   gradio
     #   hf-gradio
@@ -96,7 +96,7 @@ hf-xet==1.6.0 ; platform_machine == 'AMD64' or platform_machine == 'aarch64' or 
     # via huggingface-hub
 httpcore==1.0.9
     # via httpx
-httpcore2==2.12.0 ; sys_platform != 'emscripten'
+httpcore2==2.14.0 ; sys_platform != 'emscripten'
     # via httpx2
 httplib2==0.32.0
     # via
@@ -109,7 +109,7 @@ httpx==0.28.1
     #   huggingface-hub
     #   ollama
     #   safehttpx
-httpx2==2.12.0
+httpx2==2.14.0
     # via
     #   mcp
     #   openai
@@ -155,11 +155,11 @@ numpy==2.5.0 ; python_full_version >= '3.12'
     #   nougen-shards (pyproject.toml)
     #   gradio
     #   pandas
-oauthlib==4.0.0
+oauthlib==4.0.1
     # via requests-oauthlib
 ollama==0.6.2
     # via nougen-shards (pyproject.toml)
-openai==3.16.2
+openai==3.19.2
     # via nougen-shards (pyproject.toml)
 opentelemetry-api==1.44.0
     # via
@@ -174,7 +174,7 @@ packaging==26.3
     #   huggingface-hub
 pandas==3.0.3
     # via gradio
-pillow==12.3.0
+pillow==13.0.0
     # via gradio
 proto-plus==1.28.4
     # via google-api-core
@@ -183,13 +183,13 @@ protobuf==7.36.2
     #   google-api-core
     #   googleapis-common-protos
     #   proto-plus
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
     # via google-auth
 pycparser==3.0 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'
     # via cffi
-pydantic==2.13.5
+pydantic==2.14.4
     # via
     #   nougen-shards (pyproject.toml)
     #   fastapi
@@ -198,7 +198,7 @@ pydantic==2.13.5
     #   mcp-types
     #   ollama
     #   openai
-pydantic-core==2.46.5
+pydantic-core==2.50.5
     # via pydantic
 pydub==0.25.1
     # via gradio
@@ -305,8 +305,10 @@ uritemplate==4.2.0
     # via google-api-python-client
 urllib3==2.8.0
     # via requests
-uvicorn==0.53.0
+uvicorn==0.54.0
     # via
     #   nougen-shards (pyproject.toml)
     #   gradio
     #   mcp
+z3-solver==5.4.1.0
+    # via nougen-shards (pyproject.toml)
