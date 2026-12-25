@@ -63,7 +63,7 @@ pydub==0.25.1
 pygments==2.21.0
 pyjwt==2.14.0
 pyparsing==3.3.3
-python-dateutil==2.9.0.post0
+python-dateutil==3.0.0
 python-multipart==0.0.32
 pytz==2026.4
 pywin32==312 ; sys_platform == 'win32'
