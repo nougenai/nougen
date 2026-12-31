@@ -82,7 +82,7 @@ sqlalchemy==2.0.59
 sse-starlette==3.4.11
 starlette==1.7.0
 tomlkit==0.14.0
-tqdm==4.68.3
+tqdm==4.70.2
 truststore==0.10.4 ; sys_platform != 'emscripten'
 typer==0.27.2
 typing-extensions==4.16.0
