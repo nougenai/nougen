@@ -14,7 +14,7 @@ fastapi==0.141.1
 filelock==4.2.10
 fsspec==2026.9.0
 google-api-core==2.39.0
-google-api-python-client==2.200.0
+google-api-python-client==2.204.1
 google-auth==2.58.1
 google-auth-httplib2==0.4.2
 google-auth-oauthlib==1.4.1
